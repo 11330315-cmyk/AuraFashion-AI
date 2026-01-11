@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AuraFashion AI",
+  "description": "智能衣櫥與 AI 穿搭顧問，結合物聯網與大數據分析。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
